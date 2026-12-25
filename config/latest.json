@@ -3,17 +3,17 @@
     "module_version": 27,
     "base_sha256": "1676b70dd431ec8a2c9ca4a6089b00a25d9aa9c730010b39436dc76a61ebc69d",
     "upstream": {
-        "version_name": "4.0.2",
+        "version_name": "4.0.5",
         "version_code": "60201",
-        "build": "1437",
-        "sha256": "32f516177ba4a186bcbf925813c0368f80c77f00b3a293c4c2dbd627da561a2a",
-        "download_url": "https://download.z.weixin.qq.com/app/android/4.0.2/wxkb_1437.apk",
-        "release_date": "2026-11-11",
-        "config_file": "mappings/4.0.2.60201.1437.json"
+        "build": "1446",
+        "sha256": "63570cdf4fcc649cba2d5c28e23c915f6152c9b19cf2b78456f9aa72a02bfc19",
+        "download_url": "https://download.z.weixin.qq.com/app/android/4.0.5/wxkb_1446.apk",
+        "release_date": "2026-12-02",
+        "config_file": "mappings/4.0.5.60201.1446.json"
     },
     "release": {
-        "tag": "v27",
-        "title": "微信输入法 4.0.2 · Monet v27",
-        "channel": "official"
+        "tag": "v28-beta.1446",
+        "title": "微信输入法 4.0.5 Beta.1446 · Monet v28",
+        "channel": "beta"
     }
 }
